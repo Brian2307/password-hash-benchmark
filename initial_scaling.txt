@@ -1,0 +1,150 @@
+
+===== Requested threads: 1 =====
+
+Algorithm: SHA-256
+Passwords: 1000
+Threads: 1
+Sequential runtime: 0.001240 seconds
+Parallel runtime: 0.000916 seconds
+Sequential throughput: 806266.95 hashes/second
+Parallel throughput: 1091231.30 hashes/second
+Speedup: 1.353x
+Efficiency: 135.34%
+Validation: PASS (0 mismatches)
+
+Algorithm: PBKDF2-HMAC-SHA256
+Passwords: 1000
+Threads: 1
+Iterations: 10000
+Sequential runtime: 3.877250 seconds
+Parallel runtime: 3.586671 seconds
+Sequential throughput: 257.91 hashes/second
+Parallel throughput: 278.81 hashes/second
+Speedup: 1.081x
+Efficiency: 108.10%
+Validation: PASS (0 mismatches)
+
+===== Requested threads: 2 =====
+
+Algorithm: SHA-256
+Passwords: 1000
+Threads: 2
+Sequential runtime: 0.001026 seconds
+Parallel runtime: 0.008297 seconds
+Sequential throughput: 974488.86 hashes/second
+Parallel throughput: 120522.79 hashes/second
+Speedup: 0.124x
+Efficiency: 6.18%
+Validation: PASS (0 mismatches)
+
+Algorithm: PBKDF2-HMAC-SHA256
+Passwords: 1000
+Threads: 2
+Iterations: 10000
+Sequential runtime: 3.582678 seconds
+Parallel runtime: 1.919214 seconds
+Sequential throughput: 279.12 hashes/second
+Parallel throughput: 521.05 hashes/second
+Speedup: 1.867x
+Efficiency: 93.34%
+Validation: PASS (0 mismatches)
+
+===== Requested threads: 4 =====
+
+Algorithm: SHA-256
+Passwords: 1000
+Threads: 4
+Sequential runtime: 0.000516 seconds
+Parallel runtime: 0.000998 seconds
+Sequential throughput: 1936937.20 hashes/second
+Parallel throughput: 1001944.77 hashes/second
+Speedup: 0.517x
+Efficiency: 12.93%
+Validation: PASS (0 mismatches)
+
+Algorithm: PBKDF2-HMAC-SHA256
+Passwords: 1000
+Threads: 4
+Iterations: 10000
+Sequential runtime: 3.635096 seconds
+Parallel runtime: 1.515989 seconds
+Sequential throughput: 275.10 hashes/second
+Parallel throughput: 659.64 hashes/second
+Speedup: 2.398x
+Efficiency: 59.95%
+Validation: PASS (0 mismatches)
+
+===== Requested threads: 6 =====
+
+Algorithm: SHA-256
+Passwords: 1000
+Threads: 6
+Sequential runtime: 0.000501 seconds
+Parallel runtime: 0.003526 seconds
+Sequential throughput: 1996191.27 hashes/second
+Parallel throughput: 283636.20 hashes/second
+Speedup: 0.142x
+Efficiency: 2.37%
+Validation: PASS (0 mismatches)
+
+Algorithm: PBKDF2-HMAC-SHA256
+Passwords: 1000
+Threads: 6
+Iterations: 10000
+Sequential runtime: 3.605917 seconds
+Parallel runtime: 1.021659 seconds
+Sequential throughput: 277.32 hashes/second
+Parallel throughput: 978.80 hashes/second
+Speedup: 3.529x
+Efficiency: 58.82%
+Validation: PASS (0 mismatches)
+
+===== Requested threads: 8 =====
+
+Algorithm: SHA-256
+Passwords: 1000
+Threads: 8
+Sequential runtime: 0.000560 seconds
+Parallel runtime: 0.007865 seconds
+Sequential throughput: 1786767.20 hashes/second
+Parallel throughput: 127144.06 hashes/second
+Speedup: 0.071x
+Efficiency: 0.89%
+Validation: PASS (0 mismatches)
+
+Algorithm: PBKDF2-HMAC-SHA256
+Passwords: 1000
+Threads: 8
+Iterations: 10000
+Sequential runtime: 3.552934 seconds
+Parallel runtime: 0.759119 seconds
+Sequential throughput: 281.46 hashes/second
+Parallel throughput: 1317.32 hashes/second
+Speedup: 4.680x
+Efficiency: 58.50%
+Validation: PASS (0 mismatches)
+
+===== Requested threads: 12 =====
+
+Algorithm: SHA-256
+Passwords: 1000
+Threads: 12
+Sequential runtime: 0.000572 seconds
+Parallel runtime: 0.015297 seconds
+Sequential throughput: 1748578.84 hashes/second
+Parallel throughput: 65370.79 hashes/second
+Speedup: 0.037x
+Efficiency: 0.31%
+Validation: PASS (0 mismatches)
+
+Algorithm: PBKDF2-HMAC-SHA256
+Passwords: 1000
+Threads: 12
+Iterations: 10000
+Sequential runtime: 3.536401 seconds
+Parallel runtime: 0.554063 seconds
+Sequential throughput: 282.77 hashes/second
+Parallel throughput: 1804.85 hashes/second
+Speedup: 6.383x
+Efficiency: 53.19%
+Validation: PASS (0 mismatches)
